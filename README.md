@@ -1,0 +1,1 @@
+A collection of small Python data visualization projects.
